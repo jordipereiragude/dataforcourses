@@ -53,3 +53,4 @@ Contenido:
 - marketing.csv: datos marketing https://pub.ww.ovgu.de/lichters/mma/lecture/OVGU_MMA_Lecture_Examples.html
 - citibike.xlsx: Datos de citibike reducidos
 - ordenadores.xlsx: Datos de un test de uso de mac en clase
+- meseta.xlsx: Datos parciales de meseta case
